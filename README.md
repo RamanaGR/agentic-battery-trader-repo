@@ -1,5 +1,10 @@
 # Battery Decision Support Agent
 
+![Python](https://img.shields.io/badge/python-3.9+-blue)
+![Tests](https://img.shields.io/badge/tests-19%20passed-brightgreen)
+![License](https://img.shields.io/badge/license-MIT-lightgrey)
+![Providers](https://img.shields.io/badge/LLM-OpenRouter%20%7C%20OpenAI%20%7C%20Ollama-orange)
+
 An LLM-powered **multi-agent system** that analyses battery storage performance data and produces actionable trading recommendations.
 
 The system compares **Historical** operation against **Perfect Foresight** to quantify the revenue gap, identify what drove it, and generate grounded recommendations — entirely through structured tool calls. The LLM never reads raw data.
